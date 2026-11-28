@@ -1,6 +1,6 @@
 # cloro tool for Open WebUI
 
-Give Open WebUI models six tools from [cloro](https://cloro.dev?utm_source=open-webui&utm_medium=byok):
+Give Open WebUI models seven tools from [cloro](https://cloro.dev?utm_source=open-webui&utm_medium=byok):
 
 | Tool | What it returns | cloro credits |
 | --- | --- | --: |
@@ -10,8 +10,11 @@ Give Open WebUI models six tools from [cloro](https://cloro.dev?utm_source=open-
 | `ask_google_ai_mode` | The answer that Google AI Mode shows, with its sources | 6 |
 | `ask_gemini` | The answer that the Gemini web app shows, with its sources | 6 |
 | `ask_bing_ai_mode` | The answer that Bing AI Mode shows, with its sources | 6 |
+| `ask_meta_ai` | The answer that Meta AI shows, with its sources | 6 |
 
 `google_search` and `bing_search` list the ads on the page in an "Ads" section, when the page has ads. The ads cost no extra credits. Each source is also sent to the chat as a citation. The ads are not. The free plan has 500 credits a month.
+
+Meta AI gives no answer to some "best X" product prompts. `ask_meta_ai` then returns a cloro error, and a retry does not help.
 
 Use it to see what Google, Bing and the AI assistants tell users about a topic or a brand, and which pages they cite. For plain web search, a SERP-only provider costs less.
 
@@ -33,6 +36,7 @@ Example prompts:
 - "Compare the Gemini and Google AI Mode answers for 'best running shoes for flat feet'."
 - "What does Bing AI Mode say about example.com, and which pages does it cite?"
 - "Search Bing in the UK for 'best rank tracker'. Does the AI Overview cite example.com?"
+- "What does Meta AI say about example.com, and which pages does it cite?"
 
 The tool needs `httpx` and `pydantic`, which Open WebUI already installs.
 
@@ -49,7 +53,7 @@ Open WebUI supports MCP servers over Streamable HTTP from version 0.6.31. cloro'
 7. Open **Advanced** and set **Function Name Filter List** to:
 
    ```
-   scrape_google, scrape_bing, scrape_chatgpt, scrape_google_ai_mode, scrape_bing_aimode, scrape_gemini, resolve_google_redirect, list_countries
+   scrape_google, scrape_bing, scrape_chatgpt, scrape_google_ai_mode, scrape_bing_aimode, scrape_gemini, scrape_meta_ai, resolve_google_redirect, list_countries
    ```
 
    `scrape_bing` is the Bing Search tool. It returns the organic results and the ads. With `include.aioverview`, it also returns the AI Overview.

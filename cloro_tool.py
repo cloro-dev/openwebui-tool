@@ -1,11 +1,11 @@
 """
-title: cloro: Google and Bing AI Overviews, ChatGPT, AI Mode, Gemini and Bing AI Mode answers
+title: cloro: Google and Bing AI Overviews, ChatGPT, AI Mode, Gemini, Bing AI Mode and Meta AI answers
 author: cloro
 author_url: https://cloro.dev?utm_source=open-webui&utm_medium=byok
 git_url: https://github.com/cloro-dev/openwebui-tool.git
-description: Google and Bing results with the AI Overview, and the answers that ChatGPT, Google AI Mode, Gemini and Bing AI Mode show to users, with their sources. Needs a cloro API key.
+description: Google and Bing results with the AI Overview, and the answers that ChatGPT, Google AI Mode, Gemini, Bing AI Mode and Meta AI show to users, with their sources. Needs a cloro API key.
 required_open_webui_version: 0.13.0
-version: 0.4.0
+version: 0.5.0
 license: MIT
 """
 
@@ -121,6 +121,14 @@ class Tools:
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
         return await self._answer("bing/aimode", "Bing AI Mode", prompt, country, __event_emitter__)
+
+    async def ask_meta_ai(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
+        """
+        Send a prompt to Meta AI and return its answer and the sources it cites. Costs 6 cloro credits.
+        :param prompt: The prompt to send. The maximum is 10,000 characters.
+        :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default. CN and RU are not available.
+        """
+        return await self._answer("meta-ai", "Meta AI", prompt, country, __event_emitter__)
 
     async def _answer(self, engine: str, label: str, prompt: str, country: str, emitter) -> str:
         result = await self._call(

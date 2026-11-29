@@ -241,6 +241,7 @@ def test_search_without_ads(monkeypatch):
         ("ask_google_ai_mode", "aimode", "Google AI Mode"),
         ("ask_gemini", "gemini", "Gemini"),
         ("ask_bing_ai_mode", "bing/aimode", "Bing AI Mode"),
+        ("ask_meta_ai", "meta-ai", "Meta AI"),
     ],
 )
 def test_answer_tools(monkeypatch, method, engine, label):
@@ -296,7 +297,7 @@ def test_missing_key_makes_no_request(monkeypatch):
     assert calls == []
 
 
-def test_public_methods_are_the_six_tools():
+def test_public_methods_are_the_seven_tools():
     names = sorted(
         n for n in dir(cloro_tool.Tools()) if not n.startswith("_") and callable(getattr(cloro_tool.Tools(), n))
     )
@@ -306,6 +307,7 @@ def test_public_methods_are_the_six_tools():
         "ask_chatgpt",
         "ask_gemini",
         "ask_google_ai_mode",
+        "ask_meta_ai",
         "bing_search",
         "google_search",
     ]

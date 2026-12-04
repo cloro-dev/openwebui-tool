@@ -12,7 +12,7 @@ Give Open WebUI models seven tools from [cloro](https://cloro.dev?utm_source=ope
 | `ask_bing_ai_mode` | The answer that Bing AI Mode shows, with its sources | 6 |
 | `ask_meta_ai` | The answer that Meta AI shows, with its sources | 6 |
 
-`google_search` and `bing_search` list the ads on the page in an "Ads" section, when the page has ads. The ads cost no extra credits. Each source is also sent to the chat as a citation. The ads are not. The free plan has 500 credits a month.
+`google_search` and `bing_search` list the ads on the page in an "Ads" section, when the page has ads. The ads cost no extra credits. Each source is also sent to the chat as a citation. The ads are not. The free plan has up to 3,000 credits a month.
 
 Meta AI gives no answer to some "best X" product prompts. `ask_meta_ai` then returns a cloro error, and a retry does not help.
 

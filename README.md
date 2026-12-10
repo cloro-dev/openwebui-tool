@@ -1,6 +1,6 @@
 # cloro tool for Open WebUI
 
-Give Open WebUI models seven tools from [cloro](https://cloro.dev?utm_source=open-webui&utm_medium=byok):
+Give Open WebUI models seven tools from [cloro](https://cloro.com?utm_source=open-webui&utm_medium=byok):
 
 | Tool | What it returns | cloro credits |
 | --- | --- | --: |
@@ -22,7 +22,7 @@ There are two ways to connect cloro to Open WebUI. Option 1 is this tool. Option
 
 ## Option 1: install the tool
 
-1. Get an API key at [dashboard.cloro.dev/api-keys](https://dashboard.cloro.dev/api-keys?utm_source=open-webui&utm_medium=byok).
+1. Get an API key at [dashboard.cloro.com/api-keys](https://dashboard.cloro.com/api-keys?utm_source=open-webui&utm_medium=byok).
 2. In Open WebUI, open **Workspace > Tools** and select **Create**. Paste the contents of [`cloro_tool.py`](cloro_tool.py) and save. You can also get it from the Open WebUI community site, or use **Import from URL** with the raw URL of `cloro_tool.py`.
 3. Select **Valves** (the gear icon on the tool's row). Set:
    - `api_key`: your cloro API key.
@@ -62,7 +62,7 @@ Open WebUI supports MCP servers over Streamable HTTP from version 0.6.31. cloro'
 8. Set **Access Control** for the users who can use the server, then save.
 9. Turn the server on for a model or a chat, as in step 4 of Option 1.
 
-Each MCP tool call is a sync request. It costs the engine's credits plus a 2-credit sync surcharge (see [providers and pricing](https://cloro.dev/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` is free and `resolve_google_redirect` costs 1 credit.
+Each MCP tool call is a sync request. It costs the engine's credits plus a 2-credit sync surcharge (see [providers and pricing](https://cloro.com/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` is free and `resolve_google_redirect` costs 1 credit.
 
 Open WebUI shows a warning that its MCP support is experimental. If the model does not call the tools, use a model with reliable native tool calling.
 

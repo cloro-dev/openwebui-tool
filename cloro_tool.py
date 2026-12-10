@@ -1,7 +1,7 @@
 """
 title: cloro: Google and Bing AI Overviews, ChatGPT, AI Mode, Gemini, Bing AI Mode and Meta AI answers
 author: cloro
-author_url: https://cloro.dev?utm_source=open-webui&utm_medium=byok
+author_url: https://cloro.com?utm_source=open-webui&utm_medium=byok
 git_url: https://github.com/cloro-dev/openwebui-tool.git
 description: Google and Bing results with the AI Overview, and the answers that ChatGPT, Google AI Mode, Gemini, Bing AI Mode and Meta AI show to users, with their sources. Needs a cloro API key.
 required_open_webui_version: 0.13.0
@@ -19,7 +19,7 @@ class Tools:
     class Valves(BaseModel):
         api_key: str = Field(
             default="",
-            description="cloro API key. Get one at https://dashboard.cloro.dev/api-keys?utm_source=open-webui&utm_medium=byok",
+            description="cloro API key. Get one at https://dashboard.cloro.com/api-keys?utm_source=open-webui&utm_medium=byok",
         )
         country: str = Field(
             default="US",

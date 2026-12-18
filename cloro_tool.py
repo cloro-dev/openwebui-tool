@@ -31,7 +31,7 @@ class Tools:
 
     async def google_search(self, query: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Search Google and return the organic results, the ads and the AI Overview, with the sources the AI Overview cites. Costs 7 cloro credits.
+        Search Google and return the organic results, the ads and the AI Overview, with the sources the AI Overview cites. Costs 5 cloro credits.
         :param query: The search query.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
@@ -39,7 +39,7 @@ class Tools:
 
     async def bing_search(self, query: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Search Bing and return the organic results, the ads and the AI Overview (Bing's AI summary at the top of the results page), with the sources the AI Overview cites. Costs 7 cloro credits.
+        Search Bing and return the organic results, the ads and the AI Overview (Bing's AI summary at the top of the results page), with the sources the AI Overview cites. Costs 5 cloro credits.
         :param query: The search query. The maximum is 3,500 characters after URL encoding, and fewer for non-Latin scripts.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default. CN, KR and RU are not available.
         """
@@ -92,7 +92,7 @@ class Tools:
 
     async def ask_chatgpt(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Send a prompt to the ChatGPT web app and return its answer and the sources it cites. Costs 7 cloro credits.
+        Send a prompt to the ChatGPT web app and return its answer and the sources it cites. Costs 5 cloro credits.
         :param prompt: The prompt to send.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
@@ -100,7 +100,7 @@ class Tools:
 
     async def ask_google_ai_mode(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Send a prompt to Google AI Mode and return its answer and the sources it cites. Costs 6 cloro credits.
+        Send a prompt to Google AI Mode and return its answer and the sources it cites. Costs 4 cloro credits.
         :param prompt: The prompt to send.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
@@ -108,7 +108,7 @@ class Tools:
 
     async def ask_gemini(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Send a prompt to the Gemini web app and return its answer and the sources it cites. Costs 6 cloro credits.
+        Send a prompt to the Gemini web app and return its answer and the sources it cites. Costs 4 cloro credits.
         :param prompt: The prompt to send.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
@@ -116,7 +116,7 @@ class Tools:
 
     async def ask_bing_ai_mode(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Send a prompt to Bing AI Mode and return its answer and the sources it cites. Costs 6 cloro credits.
+        Send a prompt to Bing AI Mode and return its answer and the sources it cites. Costs 4 cloro credits.
         :param prompt: The prompt to send. The maximum is 3,500 characters after URL encoding, and fewer for non-Latin scripts.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default.
         """
@@ -124,7 +124,7 @@ class Tools:
 
     async def ask_meta_ai(self, prompt: str, country: str = "", __event_emitter__=None) -> str:
         """
-        Send a prompt to Meta AI and return its answer and the sources it cites. Costs 6 cloro credits.
+        Send a prompt to Meta AI and return its answer and the sources it cites. Costs 4 cloro credits.
         :param prompt: The prompt to send. The maximum is 10,000 characters.
         :param country: Optional ISO 3166-1 alpha-2 country code. Leave empty to use the default. CN and RU are not available.
         """

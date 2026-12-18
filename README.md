@@ -4,13 +4,13 @@ Give Open WebUI models seven tools from [cloro](https://cloro.com?utm_source=ope
 
 | Tool | What it returns | cloro credits |
 | --- | --- | --: |
-| `google_search` | Google organic results, the ads, the AI Overview and the sources it cites, People also ask | 7 |
-| `bing_search` | Bing organic results, the ads, the AI Overview (Bing's AI summary) and the sources it cites | 7 |
-| `ask_chatgpt` | The answer that the ChatGPT web app shows, with its sources | 7 |
-| `ask_google_ai_mode` | The answer that Google AI Mode shows, with its sources | 6 |
-| `ask_gemini` | The answer that the Gemini web app shows, with its sources | 6 |
-| `ask_bing_ai_mode` | The answer that Bing AI Mode shows, with its sources | 6 |
-| `ask_meta_ai` | The answer that Meta AI shows, with its sources | 6 |
+| `google_search` | Google organic results, the ads, the AI Overview and the sources it cites, People also ask | 5 |
+| `bing_search` | Bing organic results, the ads, the AI Overview (Bing's AI summary) and the sources it cites | 5 |
+| `ask_chatgpt` | The answer that the ChatGPT web app shows, with its sources | 5 |
+| `ask_google_ai_mode` | The answer that Google AI Mode shows, with its sources | 4 |
+| `ask_gemini` | The answer that the Gemini web app shows, with its sources | 4 |
+| `ask_bing_ai_mode` | The answer that Bing AI Mode shows, with its sources | 4 |
+| `ask_meta_ai` | The answer that Meta AI shows, with its sources | 4 |
 
 `google_search` and `bing_search` list the ads on the page in an "Ads" section, when the page has ads. The ads cost no extra credits. Each source is also sent to the chat as a citation. The ads are not. The free plan has up to 3,000 credits a month.
 
@@ -62,7 +62,7 @@ Open WebUI supports MCP servers over Streamable HTTP from version 0.6.31. cloro'
 8. Set **Access Control** for the users who can use the server, then save.
 9. Turn the server on for a model or a chat, as in step 4 of Option 1.
 
-Each MCP tool call is a sync request. It costs the engine's credits plus a 2-credit sync surcharge (see [providers and pricing](https://cloro.com/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` is free and `resolve_google_redirect` costs 1 credit.
+Each MCP tool call is a sync request. It costs the engine's credits, the same as an async request (see [providers and pricing](https://cloro.com/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` is free and `resolve_google_redirect` costs 0.1 credits.
 
 Open WebUI shows a warning that its MCP support is experimental. If the model does not call the tools, use a model with reliable native tool calling.
 

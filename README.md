@@ -62,7 +62,7 @@ Open WebUI supports MCP servers over Streamable HTTP from version 0.6.31. cloro'
 8. Set **Access Control** for the users who can use the server, then save.
 9. Turn the server on for a model or a chat, as in step 4 of Option 1.
 
-Each MCP tool call costs the engine's credits (see [providers and pricing](https://cloro.com/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` is free and `resolve_google_redirect` costs 0.1 credits.
+Each MCP tool call costs the engine's credits (see [providers and pricing](https://cloro.com/docs/guides/providers?utm_source=open-webui&utm_medium=byok)). `list_countries` and `resolve_google_redirect` cost 0 credits.
 
 Open WebUI shows a warning that its MCP support is experimental. If the model does not call the tools, use a model with reliable native tool calling.
 
